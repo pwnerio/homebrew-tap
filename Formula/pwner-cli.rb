@@ -8,10 +8,10 @@ class PwnerCli < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://pwner.io/releases/v0.1.0/pwner-cli-darwin-aarch64.tar.gz"
-      sha256 "0ba25e2c6ea011c37391eb340a5b8d7dfe2218f4c391120e42a6ff78d22a7b41"
+      sha256 "fafe1b26b6915ca1a882735fea144af637db7e31182565f73520ea41b111869d"
     else
       url "https://pwner.io/releases/v0.1.0/pwner-cli-darwin-x86_64.tar.gz"
-      sha256 "d71fdde815ca08b605dc8c70822dd908ffd41c753f667aa7cd82784b2cdeb3a2"
+      sha256 "3bbc303bc5fe166603686d068b71c02586964706d4456f208631d28f1cbcc317"
     end
   end
 
